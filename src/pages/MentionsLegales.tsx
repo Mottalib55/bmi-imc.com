@@ -8,7 +8,7 @@ const MentionsLegales = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Mentions légales de BMI-IMC.com : éditeur, hébergeur</title>
-        <meta name="description" content="Mentions légales et conditions d'utilisation de BMI-IMC.com, calculateur IMC gratuit. Informations éditeur, propriété intellectuelle, politique de confidentialité." />
+        <meta name="description" content="Éditeur du site BMI-IMC.com, responsable de publication, coordonnées, hébergeur et conditions d'utilisation, ainsi que les limites des résultats affichés." />
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href="https://bmi-imc.com/mentions-legales/" />
       </Helmet>

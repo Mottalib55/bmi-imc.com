@@ -9,7 +9,7 @@ const About = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>BMI-IMC.com: who publishes it, and how it is built</title>
-        <meta name="description" content="Learn about BMI-IMC.com, a free Body Mass Index calculator created by Radif Partners, Publisher of calculators and practical guides. Accurate BMI calculations based on WHO standards in 9 languages." />
+        <meta name="description" content="BMI-IMC.com is published by Radif Partners. Who we are, where the WHO thresholds we use come from, how pages are checked and how often they are updated." />
         <link rel="canonical" href="https://bmi-imc.com/about/" />
       </Helmet>
       <Header />

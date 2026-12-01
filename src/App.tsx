@@ -6,6 +6,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import { SEOHead } from "@/components/SEOHead";
+import { TableScrollHint } from "@/components/TableScrollHint";
 import PageLoader from "@/components/PageLoader";
 
 // Main pages
@@ -147,6 +148,7 @@ const App = () => (
       <HelmetProvider>
       <BrowserRouter>
         <SEOHead />
+        <TableScrollHint />
         <Suspense fallback={<PageLoader />}>
         <Routes>
           {/* Homepage = English */}

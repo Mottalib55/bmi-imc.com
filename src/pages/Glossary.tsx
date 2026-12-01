@@ -76,7 +76,7 @@ const Glossary = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>BMI glossary: every term explained in plain English</title>
-        <meta name="description" content="Complete glossary of BMI, body mass index, obesity, underweight, healthy weight, metabolic rate, body fat percentage and 30+ health terms. Evidence-based definitions from WHO and CDC." />
+        <meta name="description" content="Complete glossary of BMI, body mass index, obesity, underweight, healthy weight, metabolic rate, body fat percentage and 30+ health terms with WHO definitions." />
         <link rel="canonical" href="https://bmi-imc.com/glossary/" />
         <meta property="og:title" content="BMI Glossary: 45 Health & Weight Terms Defined" />
         <meta property="og:description" content="Complete glossary of BMI and health terms with evidence-based definitions from WHO and CDC." />

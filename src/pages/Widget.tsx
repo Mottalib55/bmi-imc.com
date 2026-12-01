@@ -26,7 +26,7 @@ const Widget = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Free BMI Calculator Widget - Embed on Your Website</title>
-        <meta name="description" content="Add a free BMI calculator widget to your website or blog. Copy the embed code and paste it into your HTML. Lightweight, responsive, no dependencies." />
+        <meta name="description" content="Add a free BMI calculator widget to your website or blog. Copy the embed code and paste it into your HTML. Lightweight, responsive, no dependencies required." />
         <link rel="canonical" href="https://bmi-imc.com/widget/" />
         <meta property="og:title" content="Free BMI Calculator Widget - Embed on Your Website" />
         <meta property="og:description" content="Add a free BMI calculator widget to your website or blog. Copy the embed code and paste it." />

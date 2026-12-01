@@ -51,7 +51,7 @@ const Methodologie = () => {
         <title>IMC : notre méthode de calcul et nos sources officielles</title>
         <meta
           name="description"
-          content="La formule de l'IMC, l'origine des seuils de l'OMS, ce que l'indice ne mesure pas, la fréquence des mises à jour et les sources officielles utilisées sur bmi-imc.com."
+          content="La formule de l'IMC, l'origine des seuils de l'OMS, ce que l'indice ne mesure pas, la fréquence des mises à jour et les sources officielles utilisées."
         />
         <link rel="canonical" href="https://bmi-imc.com/methodologie/" />
       </Helmet>

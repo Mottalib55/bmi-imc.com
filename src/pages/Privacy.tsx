@@ -54,7 +54,7 @@ const Privacy = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>bmi-imc.com privacy policy: Google Analytics audience measurement</title>
+        <title>bmi-imc.com privacy policy: Google Analytics measurement</title>
         <meta
           name="description"
           content="What bmi-imc.com measures with Google Analytics (_ga cookies, 13 months at most, no advertising), what stays in your browser, your rights and how to object."

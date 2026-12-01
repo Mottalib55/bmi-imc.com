@@ -51,7 +51,7 @@ const Methodology = () => {
         <title>BMI methodology: our calculation and official sources</title>
         <meta
           name="description"
-          content="The BMI formula, where the WHO thresholds come from, what the index does not measure, how often pages are updated and the official sources used on bmi-imc.com."
+          content="The BMI formula, where the WHO thresholds come from, what the index does not measure, how often pages are updated and the official sources behind them."
         />
         <link rel="canonical" href="https://bmi-imc.com/methodology/" />
       </Helmet>

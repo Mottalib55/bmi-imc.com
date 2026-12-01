@@ -54,10 +54,10 @@ const Confidentialite = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Confidentialité de bmi-imc.com : mesure d’audience Google Analytics</title>
+        <title>Confidentialité de bmi-imc.com : Google Analytics et cookies</title>
         <meta
           name="description"
-          content="Ce que bmi-imc.com mesure avec Google Analytics (cookies _ga, 13 mois au plus, sans publicité), ce qui reste dans votre navigateur, vos droits et comment vous opposer."
+          content="Ce que bmi-imc.com mesure avec Google Analytics (cookies _ga, 13 mois au plus, sans publicité), ce qui reste dans votre navigateur et vos droits d’opposition."
         />
         <link rel="canonical" href="https://bmi-imc.com/confidentialite/" />
       </Helmet>

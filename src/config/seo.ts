@@ -9,13 +9,13 @@ export const defaultSEO: PageSEO[] = [
   {
     path: "/confidentialite",
     lang: "fr",
-    title: "Confidentialité de bmi-imc.com : mesure d’audience Google Analytics",
-    description: "Ce que bmi-imc.com mesure avec Google Analytics (cookies _ga, 13 mois au plus, sans publicité), ce qui reste dans votre navigateur, vos droits et comment vous opposer.",
+    title: "Confidentialité de bmi-imc.com : Google Analytics et cookies",
+    description: "Ce que bmi-imc.com mesure avec Google Analytics (cookies _ga, 13 mois au plus, sans publicité), ce qui reste dans votre navigateur et vos droits d’opposition.",
   },
   {
     path: "/privacy",
     lang: "en",
-    title: "bmi-imc.com privacy policy: Google Analytics audience measurement",
+    title: "bmi-imc.com privacy policy: Google Analytics measurement",
     description: "What bmi-imc.com measures with Google Analytics (_ga cookies, 13 months at most, no advertising), what stays in your browser, your rights and how to object.",
   },
   // Confidentialité et mentions légales des autres langues (copie de src/config/legal-local.ts)
@@ -704,7 +704,7 @@ export const defaultSEO: PageSEO[] = [
   {
     path: "/mentions-legales",
     lang: "fr",
-    title: "Mentions légales de BMI-IMC.com : éditeur, hébergeur, contact",
+    title: "Mentions légales de BMI-IMC.com : éditeur, hébergeur",
     description: "Éditeur du site BMI-IMC.com, responsable de publication, coordonnées, hébergeur et conditions d'utilisation, ainsi que les limites des résultats affichés.",
   },
 ];

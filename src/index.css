@@ -32,7 +32,7 @@
     --popover: 0 0% 100%;
     --popover-foreground: 222 47% 11%;
 
-    --primary: 160 84% 39%;
+    --primary: 160 84% 28%; /* 39 % donnait 2,59 de contraste avec le texte blanc des boutons ; 28 % = 4,7 (2026-12-01) */
     --primary-foreground: 0 0% 100%;
 
     --secondary: 210 40% 96%;
@@ -197,3 +197,22 @@
     to { opacity: 1; transform: scale(1); }
   }
 }
+
+/* Indice pour un tableau plus large que l'écran (attribut posé par TableScrollHint.tsx, 2026-12-01) */
+[data-indice-defilement]::before {
+  display: block;
+  position: sticky;
+  left: 0;
+  margin-bottom: 0.25rem;
+  font-size: 0.8125rem;
+  color: hsl(var(--muted-foreground));
+}
+[data-indice-defilement="fr"]::before { content: "Faites glisser pour voir tout le tableau →"; }
+[data-indice-defilement="en"]::before { content: "Swipe to see the whole table →"; }
+[data-indice-defilement="es"]::before { content: "Desliza para ver toda la tabla →"; }
+[data-indice-defilement="it"]::before { content: "Scorri per vedere tutta la tabella →"; }
+[data-indice-defilement="pt"]::before { content: "Deslize para ver a tabela inteira →"; }
+[data-indice-defilement="de"]::before { content: "Wischen, um die ganze Tabelle zu sehen →"; }
+[data-indice-defilement="ar"]::before { content: "← اسحب لرؤية الجدول كاملاً"; right: 0; left: auto; }
+[data-indice-defilement="hi"]::before { content: "पूरी तालिका देखने के लिए स्वाइप करें →"; }
+[data-indice-defilement="zh"]::before { content: "左右滑动查看完整表格 →"; }

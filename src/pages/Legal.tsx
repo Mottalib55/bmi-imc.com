@@ -8,7 +8,7 @@ const Legal = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Legal notice for BMI-IMC.com: publisher and hosting</title>
-        <meta name="description" content="Legal notice and terms of use for BMI-IMC.com, a free BMI calculator. Publisher information, intellectual property, privacy policy and disclaimer." />
+        <meta name="description" content="Publisher of BMI-IMC.com, person responsible for content, contact details, hosting provider and terms of use, together with the limits of the results shown." />
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href="https://bmi-imc.com/legal/" />
       </Helmet>
